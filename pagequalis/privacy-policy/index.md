@@ -46,8 +46,8 @@ your page is added to the link, and it is opened without sending a referrer.
 
 <div class="contact">
   <strong>Email:</strong>
-  <a href="mailto:{{ site.contact.email }}">
-    {{ site.contact.email }}
+  <a href="mailto:{{ site.pagequalis.email }}">
+    {{ site.pagequalis.email }}
   </a>
 </div>
 <footer>

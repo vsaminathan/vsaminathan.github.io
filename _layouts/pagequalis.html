@@ -4,17 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X740FTE04D"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-X740FTE04D');
-  </script>
+  {% include ga4.html %}
   <meta name="google-site-verification" content="glVo5iX3-0ge2EQhlzlWsl7E5SVM8MB7XMw7wv_I6PI" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/logo-48.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo-16.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/pagequalis-logo-48.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/pagequalis-logo-16.png">
   <title>{{ page.title | default: "PageQualis | Webpage Quality Companion" | escape }}</title>
   <meta name="description" content="{{ page.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/pagequalis.css' | relative_url }}">
@@ -37,7 +30,7 @@
     <div class="container header-inner">
 
       <a class="brand" href="{{ '/pagequalis/' | relative_url }}" aria-label="PageQualis home">
-        <img src="{{ '/assets/images/logo-128.png' | relative_url }}" alt="" class="brand-logo" width="40" height="40">
+        <img src="{{ '/assets/images/pagequalis-logo-128.png' | relative_url }}" alt="" class="brand-logo" width="40" height="40">
         <span>PageQualis</span>
       </a>
 
@@ -327,7 +320,7 @@
     <div class="container footer-inner">
 
       <a class="brand footer-brand" href="{{ '/pagequalis/' | relative_url }}" aria-label="PageQualis home">
-        <img src="{{ '/assets/images/logo-128.png' | relative_url }}" alt="" class="brand-logo" width="35" height="35">
+        <img src="{{ '/assets/images/pagequalis-logo-128.png' | relative_url }}" alt="" class="brand-logo" width="35" height="35">
         <span>PageQualis</span>
       </a>
 
@@ -340,7 +333,7 @@
         <a href="{{ site.pagequalis.webstore_url }}" target="_blank" rel="noopener noreferrer">
           Chrome Web Store <span aria-hidden="true">↗</span>
         </a>
-        <a href="mailto:{{ site.contact.email }}?subject={{site.contact.subject}}">Feedback
+        <a href="mailto:{{ site.pagequalis.email }}?subject={{site.pagequalis.subject}}">Feedback
         </a>
       </nav>
 

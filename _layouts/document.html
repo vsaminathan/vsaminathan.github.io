@@ -4,17 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-X740FTE04D"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-X740FTE04D');
-  </script>
+  {% include ga4.html %}
   <meta name="google-site-verification" content="48rLorCV4OUP0EBEONwsaqP2WJVkV5yL6dFv8MjSAm4" />
-  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/logo-48.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/logo-16.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/images/pagequalis-logo-48.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/images/pagequalis-logo-16.png">
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/documents.css' | relative_url }}">
@@ -26,7 +19,7 @@
     <div class="header-inner">
       <div class="branding">
         <a href="{{ '/pagequalis/' | relative_url }}">
-          <img src="/assets/images/logo-128.png" alt="" class="brand-logo">
+          <img src="/assets/images/pagequalis-logo-128.png" alt="" class="brand-logo">
           <span class="brand">PageQualis</span>
         </a>
       </div>
