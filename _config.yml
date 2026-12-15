@@ -1,7 +1,12 @@
-title: Public Documentation
-description: Documentation and policies for independent projects.
+title: Personal Portfolio
+description: A Quality Assurance leader with 15+ years of experience in software quality, technical problem-solving, automation, and building practical solutions.
+author: Vinoth Saminathan
 pagequalis:
+  landingpage_url: "https://vsaminathan.github.io/pagequalis/"
   webstore_url: "https://chromewebstore.google.com/detail/pagequalis-webpage-qualit/gpahefndhokeelfobmkiidfpokfbkbae"
-contact:
   email: "contact.pagequalis@gmail.com"
-  subject: "PageQualis Feedback"
+  subject: "PageQualis Feedback"  
+social:
+  email: "vsaminathan.tech@gmail.com"
+  linkedin: "https://www.linkedin.com/in/vinothsaminathan"
+  github: "https://github.com/vsaminathan"

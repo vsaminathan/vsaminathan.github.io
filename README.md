@@ -1,19 +1,9 @@
-# Public Documentation
+# Hi, I'm Vinoth Saminathan
 
-This repository hosts public documentation, policies, and supporting pages for my independent projects.
+I'm a Quality Assurance leader with 15+ years of experience in software quality, testing, automation, and leading distributed teams.
 
-## Projects
+I'm passionate about understanding problems, finding their root causes, and building solutions that make a meaningful difference. I believe quality is everyone's responsibility, and that doing things right should never be a compromise.
 
-<h3>
-  <a href="{{ '/pagequalis/' | relative_url }}"
-     target="_blank"
-     rel="noopener noreferrer">
-    PageQualis
-  </a>
-</h3>
+This repository is my personal space on the web - a place to share a little about my work, ideas, and projects.
 
-- [Privacy Policy]({{ '/pagequalis/privacy-policy' | relative_url }})
-
-## Contact
-
-For questions or inquiries related to a specific project, please refer to the contact information provided on its respective documentation page.
+**Focused on quality. Driven by curiosity. Always solving.**
