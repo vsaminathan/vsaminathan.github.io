@@ -7,10 +7,11 @@
   --portfolio-bg: #fcfcfa;
   --portfolio-surface: #f3f8ff;
   --portfolio-text: #172033;
-  --portfolio-muted: #647493;
-  --portfolio-primary: #0875ed;
+  --portfolio-muted: #596985;
+  --portfolio-primary: #0670e5;
   --portfolio-border: #e2eaf5;
   --portfolio-navy: #101d42;
+  --portfolio-link: #005bb5;
 
   --portfolio-font: "Inter", -apple-system, BlinkMacSystemFont,
     "Segoe UI", sans-serif;
@@ -291,6 +292,7 @@ body.portfolio {
 
 .portfolio .social-links {
   margin-top: 24px;
+  color: var(--portfolio-link);
 }
 
 .portfolio .social-links:not(:first-child) {
