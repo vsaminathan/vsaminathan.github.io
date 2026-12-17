@@ -15,8 +15,7 @@ description: A Quality Assurance leader with 15+ years of experience in software
     </h1>
 
     <p class="hero-description">
-      I bring a quality-first mindset to solving complex problems,
-      improving how teams work, and building solutions that make a difference.
+      I bring a quality-first mindset to building better software. With 17+ years of experience in quality engineering, testing, automation, and team leadership, I focus on solving problems at their root, strengthening engineering practices, and helping teams deliver products they can stand behind.
     </p>
 
     <div class="hero-actions">
@@ -29,34 +28,23 @@ description: A Quality Assurance leader with 15+ years of experience in software
 <section class="section" id="about">
   <div class="container">
     <p class="section-label">A little about me</p>
-    <h2>Quality is more than finding what went wrong. It's understanding why.</h2>
+    <h2>I look beyond what's working to understand what could work better.</h2>
 
     <div class="intro-content">
       <p>
-        I'm a Quality Assurance leader with 15+ years of experience in
-        software quality, testing, automation, and leading teams across
-        geographies.
+        I'm someone who enjoys questioning assumptions, exploring complex problems, and understanding what happens beneath the surface. I don't settle for treating symptoms when there's an opportunity to address the underlying cause.
       </p>
 
       <p>
-        I enjoy getting to the root of problems, understanding why things
-        happen, and finding solutions that address the cause rather than
-        just the symptoms. Whether it's improving a process, solving a
-        complex technical challenge, or helping teams deliver better
-        software, I believe in doing things right and never compromising
-        on quality.
+        I believe quality is shaped by the decisions made throughout development, not just by the checks performed before release. It takes thoughtful engineering, effective collaboration, shared ownership, and a willingness to continuously improve. I value practical solutions over quick fixes and meaningful outcomes over simply checking boxes.
       </p>
 
       <p>
-        That same mindset extends beyond my professional work. I'm
-        passionate about exploring ideas, learning new technologies, and
-        turning practical challenges into solutions. PageQualis, my first
-        public project, is one example of that curiosity in action.
+        Curiosity is a big part of how I approach things. I enjoy exploring new technologies, experimenting with ideas, and turning practical challenges into solutions. PageQualis, my first public project, grew out of that curiosity and my interest in solving a real-world problem.
       </p>
 
       <p>
-        I believe good engineering is about more than making things work.
-        It's about understanding, improving, and making them better.
+        For me, there's always an opportunity to question, learn, improve, and make the next outcome better.
       </p>
     </div>
   </div>
@@ -65,7 +53,7 @@ description: A Quality Assurance leader with 15+ years of experience in software
 <section class="section" id="work">
   <div class="container">
     <p class="section-label">Selected work</p>
-    <h2>Turning curiosity into something useful.</h2>
+    <h2>Building solutions to real-world problems.</h2>
 
     <article class="project-card">
       <div class="project-visual" aria-hidden="true">
@@ -79,10 +67,11 @@ description: A Quality Assurance leader with 15+ years of experience in software
         <h3>PageQualis</h3>
 
         <p>
-          A browser extension that helps you examine web page quality
-          through practical diagnostics and insights. Built to make it
-          easier to understand what's happening on a page and identify
-          opportunities to improve it.
+          A browser extension born from a simple idea: make webpage quality easier to understand and improve. I built PageQualis to bring practical insights closer to the people who create, test, and maintain websites.
+        </p>
+
+        <p>
+        A personal project driven by curiosity, problem-solving, and a belief that better products start with understanding what can be improved.
         </p>
 
         <a class="project-link"
@@ -100,7 +89,7 @@ description: A Quality Assurance leader with 15+ years of experience in software
   <div class="container">
     <div class="contact-content">
       <p class="section-label">Get in touch</p>
-      <h2>Good conversations can lead to great things.</h2>
+      <h2>Let's talk and build quality products.</h2>
 
       <p>
         Interested in connecting, exchanging ideas, or exploring

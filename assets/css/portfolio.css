@@ -95,6 +95,12 @@ body.portfolio {
   text-decoration: none;
 }
 
+.portfolio .sub-title{
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--portfolio-muted);
+}
+
 .portfolio .site-nav {
   display: flex;
   align-items: center;
@@ -291,11 +297,6 @@ body.portfolio {
   margin-left: 12px;
 }
 
-.portfolio .project-card {
-  overflow: hidden;
-  min-width: 0;
-}
-
 .portfolio .project-image {
   display: block;
   width: 100%;
@@ -358,9 +359,6 @@ body.portfolio {
     padding: 24px;
   }
 
-  .portfolio .project-visual {
-    min-height: 240px;
-  }
 }
 
 @media (max-width: 520px) {
