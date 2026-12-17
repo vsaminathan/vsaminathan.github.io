@@ -56,7 +56,7 @@ description: A Quality Assurance leader with 15+ years of experience in software
     <h2>Turning curiosity into something useful.</h2>
 
     <article class="project-card">
-      <div class="project-visual" aria-hidden="true">
+      <div class="project-visual">
       <a href="{{ site.pagequalis.landingpage_url }}" target="_blank"> 
       <img src="/assets/images/pagequalis-opengraph.png" alt="PageQualis preview" class="project-image">
       </a>
@@ -70,14 +70,15 @@ description: A Quality Assurance leader with 15+ years of experience in software
           A browser extension I built to make webpage quality easier to understand and improve. What started as an idea to bring practical quality insights closer to the browser grew into a project that combines experimentation, engineering, and problem-solving.
         </p>
 
-        <p>More projects and experiments coming soon.</p>
-
         <a class="project-link"
            href="{{ site.pagequalis.landingpage_url }}"
            target="_blank"
            rel="noopener noreferrer">
           Explore PageQualis <span aria-hidden="true">↗</span>
         </a>
+
+        <p>More projects and experiments coming soon.</p>
+
       </div>
     </article>
   </div>
