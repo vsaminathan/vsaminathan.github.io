@@ -3,11 +3,11 @@
    affecting styles on other pages of the website. */
 
 :root {
-  --pq-blue: #0875ed;
+  --pq-blue: #0668D3;
   --pq-blue-dark: #0756bd;
   --pq-navy: #101d42;
   --pq-text: #34466c;
-  --pq-muted: #647493;
+  --pq-muted: #596985;
   --pq-line: #e2eaf5;
   --pq-pale: #f3f8ff;
   --pq-white: #ffffff;
@@ -147,6 +147,10 @@
 
 .product-page .button:hover {
   transform: translateY(-2px);
+}
+
+.product-page .arrow {
+  display: inline-block;
 }
 
 .product-page .button-primary {
